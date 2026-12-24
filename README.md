@@ -1,23 +1,19 @@
-# Hi, I'm Binul
+# Hi, I'm Binul (Ben)
 
-I'm a full stack developer in Melbourne who builds with AI coding agents. I have a Master of IT (Cyber Security) from Deakin University.
+Full stack developer in Melbourne with a Master of IT (Cyber Security) from Deakin. I build with AI coding agents, and I care about privacy, access control and tests.
 
-**Open to junior full stack, AI engineering and security roles in Melbourne.**
+**Open to** junior full stack, AI engineering and security roles. Full work rights in Australia until March 2028.
 
-## Projects
+### Projects
+- [Sidegrade](https://github.com/playBit1/sidegrade): mods for a Linux desktop shell, with safe installers
+- [MediPi](https://github.com/playBit1/medipi): medication dispensers on Raspberry Pi with a Next.js admin portal
+- [MediC](https://github.com/playBit1/Virus-Prediction-And-Medicine-Management): Flutter medication reminder app with a symptom checker
+- [aiagent](https://github.com/playBit1/aiagent): a small command-line coding agent using the Gemini API
 
-- [Sidegrade](https://github.com/playBit1/sidegrade): open-source mods for a Linux desktop shell, with installers that back up every file they replace ([site](https://playbit1.github.io/sidegrade/))
-- [MediPi](https://github.com/playBit1/medipi): a medication dispensing system with a Next.js admin portal and Raspberry Pi dispensers
-- [MediPi Simulator](https://github.com/playBit1/medipi-simulator): try a MediPi dispenser in the browser, without the hardware
-- [MediC](https://github.com/playBit1/Virus-Prediction-And-Medicine-Management): a Flutter medication reminder app with a symptom checker
-- [AI Agent](https://github.com/playBit1/aiagent): a small coding agent that calls tools through the Gemini API
+### Skills
+React, TypeScript, Next.js, Node.js, Python, AWS Amplify, MongoDB, Docker, GitHub Actions
 
-## Stack
+**Security coursework:** Kali Linux, Wireshark, Autopsy
 
-- **Frontend:** React, TypeScript, Next.js, Vite, Tailwind CSS, Flutter
-- **Backend:** Node.js, Python, AWS Amplify, MongoDB, Prisma, Firebase, MQTT
-- **Tools:** Claude Code, Docker, GitHub Actions
-
-## Contact
-
+### Contact
 [LinkedIn](https://www.linkedin.com/in/binul-maneth-5b46920u/)
